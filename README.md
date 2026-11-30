@@ -13,7 +13,7 @@
 **Undergraduate Machine Learning Research Project**  
 *ES 335: Machine Learning (Semester 5) · Indian Institute of Technology Gandhinagar*  
 **Authors:** Vedant Bondekar & Dhruv Meshram  
-**Repository:** [github.com/vedantb7/attack-generalization-study](https://github.com/vedantb7/attack-generalization-study)
+**Repository:** [github.com/dhruv-meshram/nids-zero-day-generalization](https://github.com/dhruv-meshram/nids-zero-day-generalization)
 
 ---
 
@@ -122,8 +122,8 @@ Follow these steps to replicate the complete experimental study and research web
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/vedantb7/attack-generalization-study.git
-cd attack-generalization-study
+git clone https://github.com/dhruv-meshram/nids-zero-day-generalization.git
+cd nids-zero-day-generalization
 ```
 
 ### Step 2: Python Environment Setup
@@ -192,7 +192,7 @@ npm run preview
 ## 6. Repository & Notebook Pipeline
 
 ```text
-attack-generalization-study/
+nids-zero-day-generalization/
 ├── config.yaml                    # Master experiment configuration (seeds, paths, CV folds, budgets)
 ├── requirements.txt               # Direct dependencies
 ├── requirements-lock.txt          # Fully pinned dependency lockfile
